@@ -10,10 +10,10 @@ class Main {
 
     public static void main() throws IOException {
         List<String> input = Files.readAllLines(Path.of("day-1/src/input.txt"));
-        System.out.println(day2(input));
+        System.out.println(part2(input));
     }
 
-    private static int day1(List<String> input) {
+    private static int part1(List<String> input) {
         int[] arr = new int[1000];
         for (String line : input) {
             int num = Integer.parseInt(line);
@@ -35,7 +35,7 @@ class Main {
         return result;
     }
 
-    private static int day2(List<String> input) {
+    private static int part2(List<String> input) {
         int[] arr = new int[1000];
         for (String line : input) {
             int num = Integer.parseInt(line);
